@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Productos | Gentleman Store</title>
+  <link rel="stylesheet" href="css/estilos.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">Gentleman</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="#productos">Productos</a></li>
+        <li><a href="#contacto">Contactos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="productos" id="productos">
+    <h2>Nuestra Colección</h2>
+    <h2 style="color:ghostwhite;" id="#camisa">Camisas</h2>
+
+    <div class="productos-grid">
+
+<div class="producto" data-producto="camisa1">
+  <img src="./img/camisa/1.jpeg" alt="Camisa Clásica" class="producto-img" />
+
+  <h4>Camisa Casual</h4>
+    <p>RD$990 💰<br>+<br>Envío Gratis 🚚</p>
+
+  <!-- Tallas como botones -->
+  <p>Talla:</p>
+  <div class="opciones" data-group="talla1">
+    <button type="button" class="opcion" data-value="S">S</button>
+    <button type="button" class="opcion" data-value="M">M</button>
+    <button type="button" class="opcion" data-value="L">L</button>
+    <button type="button" class="opcion" data-value="XL">XL</button>
+  </div>
+
+  <!-- Colores como select estilizado -->
+  <label for="color1">Color:</label>
+  <select id="color1" class="selector-estilizado" data-img-selector="camisa1">
+    <option value="" disabled selected>Selecciona un color</option>
+    <option value="Negro" data-img="./img/camisa/1.jpeg">Negro</option>
+    <option value="Blanco" data-img="./img/camisa/2.jpeg">Blanco</option>
+    <option value="Rosa Palido" data-img="./img/camisa/3.jpeg">Rosa Palido</option>
+    <option value="Verde Oscuro" data-img="./img/camisa/4.jpeg">Verde Oscuro</option>
+    <option value="Verde Menta" data-img="./img/camisa/5.jpeg">Verde Menta</option>
+    <option value="Rojo" data-img="./img/camisa/6.jpeg">Rojo</option>
+    <option value="Gris" data-img="./img/camisa/7.jpeg">Gris</option>
+    <option value="Azul Marino" data-img="./img/camisa/8.jpeg">Azul Marino</option>
+    <option value="Burdeo" data-img="./img/camisa/10.jpeg">Burdeo</option>
+    <option value="Marron" data-img="./img/camisa/11.jpeg">Marron</option>
+    <option value="Caqui" data-img="./img/camisa/12.jpeg">Caqui</option>
+    <option value="Azul" data-img="./img/camisa/13.jpeg">Azul</option>
+  </select>
+
+  <button onclick="comprarWhatsApp('Camisa Clásica', 990, 'talla1', 'color1')" class="btn">Comprar</button>
+</div>
+
+<div class="producto" data-producto="camisa2">
+  <img src="./img/camisam/1.jpeg" alt="Camisa Clásica" class="producto-img" />
+
+  <h4>Camisa Muñeca de color</h4>
+  <p>RD$990 💰<br>+<br>Envío Gratis 🚚</p>
+
+  <!-- Tallas como botones -->
+  <p>Talla:</p>
+  <div class="opciones" data-group="talla1">
+    <button type="button" class="opcion" data-value="S">S</button>
+    <button type="button" class="opcion" data-value="M">M</button>
+    <button type="button" class="opcion" data-value="L">L</button>
+    <button type="button" class="opcion" data-value="XL">XL</button>
+  </div>
+
+  <!-- Colores como select estilizado -->
+  <label for="color2">Color:</label>
+  <select id="color2" class="selector-estilizado" data-img-selector="camisa2">
+    <option value="" disabled selected>Selecciona un color</option>
+    <option value="Negro" data-img="./img/camisam/1.jpeg">Negro</option>
+    <option value="Blanco" data-img="./img/camisam/2.jpeg">Blanco</option>
+    <option value="Azul Marino" data-img="./img/camisam/3.jpeg">Rosa Palido</option>
+    <option value="Rojo Vino" data-img="./img/camisam/4.jpeg">Verde Oscuro</option>
+    <option value="Negro" data-img="./img/camisam/5.jpeg">Verde Menta</option>
+    <option value="Blanco" data-img="./img/camisam/6.jpeg">Rojo</option>
+    <option value="Azul Marino" data-img="./img/camisam/7.jpeg">Gris</option>
+    <option value="Rojo Vino" data-img="./img/camisam/8.jpeg">Azul Marino</option>
+    <option value="Negro" data-img="./img/camisam/10.jpeg">Burdeo</option>
+    <option value="Blanco" data-img="./img/camisam/11.jpeg">Marron</option>
+    <option value="Azul Marino" data-img="./img/camisam/12.jpeg">Caqui</option>
+    <option value="Rojo Vino" data-img="./img/camisam/13.jpeg">Azul</option>
+  </select>
+
+  <button onclick="comprarWhatsApp('Camisa Clásica', 1800, 'talla1', 'color1')" class="btn">Comprar</button>
+</div>
+
+
+    </div>
+  </section>
+
+  <footer id="contacto">
+    <p>&copy; 2025 Gentleman Store | Contacto: WhatsApp +1 829-230-8873</p>
+  </footer>
+
+<div class="lightbox" id="lightbox">
+  <span class="lightbox-close" onclick="cerrarLightbox()">&times;</span>
+  <img id="lightbox-img" src="" alt="Imagen ampliada" />
+</div>
+
+ <script src="./js/script.js"></script>
+</body>
+</html>

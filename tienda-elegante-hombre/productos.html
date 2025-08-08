@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Productos | Gentleman Store</title>
+  <link rel="stylesheet" href="css/estilos.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">Gentleman Store</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="productos.html">Productos</a></li>
+        <li><a href="admin.html">Admin</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="productos">
+    <h2>Nuestra Colección</h2>
+    <div class="productos-grid">
+
+      <div class="producto">
+        <img src="img/traje1.jpg" alt="Camisa Clásica" />
+        <h3>Camisa Clásica</h3>
+        <p>RD$1,800</p>
+        <label for="talla1">Talla:</label>
+        <select id="talla1">
+          <option value="S">S</option>
+          <option value="M">M</option>
+          <option value="L">L</option>
+          <option value="XL">XL</option>
+        </select>
+        <br><br>
+        <label for="color1">Color:</label>
+        <select id="color1">
+          <option value="Negro">Negro</option>
+          <option value="Blanco">Blanco</option>
+          <option value="Azul Marino">Azul Marino</option>
+        </select>
+        <br><br>
+        <button onclick="comprarWhatsApp('Camisa Clásica', 1800, 'talla1', 'color1')" class="btn">Comprar por WhatsApp</button>
+      </div>
+
+      <div class="producto">
+        <img src="img/traje2.jpg" alt="Blazer Elegante" />
+        <h3>Blazer Elegante</h3>
+        <p>RD$4,200</p>
+        <label for="talla2">Talla:</label>
+        <select id="talla2">
+          <option value="S">S</option>
+          <option value="M">M</option>
+          <option value="L">L</option>
+          <option value="XL">XL</option>
+        </select>
+        <br><br>
+        <label for="color2">Color:</label>
+        <select id="color2">
+          <option value="Negro">Negro</option>
+          <option value="Gris">Gris</option>
+          <option value="Azul Oscuro">Azul Oscuro</option>
+        </select>
+        <br><br>
+        <button onclick="comprarWhatsApp('Blazer Elegante', 4200, 'talla2', 'color2')" class="btn">Comprar por WhatsApp</button>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Gentleman Store | Contacto: WhatsApp +1 809-000-0000</p>
+  </footer>
+
+  <script>
+    function comprarWhatsApp(nombre, precio, idTalla, idColor) {
+      const talla = document.getElementById(idTalla).value;
+      const color = document.getElementById(idColor).value;
+      const mensaje = `Hola, estoy interesado en comprar el producto:
+- Nombre: ${nombre}
+- Precio: RD$${precio}
+- Talla: ${talla}
+- Color: ${color}`;
+      const telefono = '18090000000'; // Reemplaza con tu número real
+      const url = `https://wa.me/${telefono}?text=${encodeURIComponent(mensaje)}`;
+      window.open(url, '_blank');
+    }
+  </script>
+</body>
+</html>

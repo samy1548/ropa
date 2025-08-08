@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Camisa Elegante</title>
+    <style>
+        body { font-family: sans-serif; padding: 20px; }
+        .producto { max-width: 400px; }
+        img { width: 100%; border: 1px solid #ccc; }
+        select, button { margin-top: 10px; padding: 10px; width: 100%; }
+    </style>
+</head>
+<body>
+    <div class="producto">
+        <h1>Camisa Elegante</h1>
+        <img id="imagen-producto" src="img/camisa-blanco.jpg" alt="Camisa Elegante">
+        
+        <label for="color">Color:</label>
+        <select id="color" onchange="cambiarImagen()">
+            <option value="blanco">Blanco</option>
+            <option value="negro">Negro</option>
+            <option value="azul-marino">Azul Marino</option>
+        </select>
+
+        <label for="talla">Talla:</label>
+        <select id="talla">
+            <option>S</option>
+            <option>M</option>
+            <option>L</option>
+            <option>XL</option>
+        </select>
+
+        <button onclick="comprar()">Comprar por WhatsApp</button>
+    </div>
+
+    <script>
+        function cambiarImagen() {
+            const color = document.getElementById('color').value;
+            const imagen = document.getElementById('imagen-producto');
+            imagen.src = `img/camisa-${color}.jpg`;
+        }
+
+        function comprar() {
+            const color = document.getElementById('color').value;
+            const talla = document.getElementById('talla').value;
+            const mensaje = `Hola, quiero comprar la Camisa Elegante.%0AColor: ${color}%0ATalla: ${talla}%0APrecio: RD$2,500`;
+            const numero = "18091234567"; // tu número aquí
+            window.open(`https://wa.me/${numero}?text=${mensaje}`, '_blank');
+        }
+    </script>
+</body>
+</html>
